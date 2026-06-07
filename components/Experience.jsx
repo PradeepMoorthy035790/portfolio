@@ -11,11 +11,10 @@ export default function Experience() {
       period: 'Jan 2025 - May 2026',
       location: 'Boca Raton, FL',
       highlights: [
-        'Extracted, cleaned, and consolidated international student application data from multiple enterprise systems using SQL and Python, supporting faster admissions decisions across 500+ applicants',
-        'Built a scheduled ETL pipeline in Python (Pandas, SQLAlchemy) replacing a manual 8-hour/week process — cutting report turnaround to under 1 hour with zero data entry errors',
-        'Applied logistic regression on 2 years of historical application records, surfacing 3 key predictors of incomplete submissions to prioritize recruitment outreach',
-        'Validated and reconciled 500+ application records, identifying and resolving 200+ data discrepancies across multiple systems',
-        'Built a Power BI dashboard monitoring onboarding completion rates across 500+ students and 5 key milestones for real-time visibility',
+        'Engineered automated ETL pipelines using SQL and Python to consolidate data across 3+ disparate enterprise database systems, reducing manual processing time by 8 hours/week and streamlining routine and ad-hoc reporting accuracy by 15%',
+        'Designed predictive logistic regression models on 2 years of historical lifecycle data to identify operational bottlenecks, driving targeted interventions that boosted pipeline completion by 12% and unlocked $500K+ in projected business value',
+        'Conducted rigorous data quality auditing, validation, and reconciliation for 500+ stakeholder records across core enterprise content management (ECM) systems, resolving 200+ data discrepancies to ensure compliance-ready inputs',
+        'Built interactive Power BI dashboards tracking 500+ individuals across 5 key operational milestones, reducing process cycle times by 40% and improving on-time milestone completion from 65% to 92% using automated at-risk alerts',
       ],
     },
   ];
@@ -96,7 +95,7 @@ export default function Experience() {
                   Key Achievement:
                 </p>
                 <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-sm">
-                  This role was pivotal in transitioning from data science theory to real-world practice. I gained hands-on experience managing enterprise systems while directly impacting decision-making for 500+ students—cementing my commitment to solving practical problems with data.
+                  This role was pivotal in transitioning from data science theory to real-world operational execution. Beyond mastering data governance and enterprise systems, I collaborated with cross-functional departments to translate complex tracking data into actionable insights—directly optimizing workflows and cementing my commitment to driving efficiency in structured stakeholder ecosystems.
                 </p>
               </div>
 

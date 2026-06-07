@@ -4,31 +4,38 @@ function Certifications() {
   const certificates = [
     {
       id: 1,
-      title: 'The Deadline Effect',
-      subtitle: 'Mastering Time Management',
-      icon: '⏰',
-      color: 'from-orange-400 to-orange-600',
-    },
-    {
-      id: 2,
-      title: 'Problem Solving',
-      subtitle: 'Basic Certificate',
-      icon: '🧩',
-      color: 'from-purple-400 to-purple-600',
-    },
-    {
-      id: 3,
-      title: 'Python Fundamentals',
-      subtitle: 'Basic Certificate',
-      icon: '🐍',
+      title: 'Certified Biomedical Research Investigator',
+      subtitle: 'CITI Program | Issued May 2026 · Expires May 2029',
+      icon: '🔬',
       color: 'from-blue-400 to-blue-600',
     },
     {
+      id: 2,
+      title: 'Data or Specimens Only Research',
+      subtitle: 'CITI Program | Issued May 2026 · Expires May 2029',
+      icon: '📋',
+      color: 'from-green-400 to-green-600',
+    },
+    {
+      id: 3,
+      title: 'Conflicts of Interest in Research',
+      subtitle: 'CITI Program | Issued May 2026 · Expires May 2030',
+      icon: '⚖️',
+      color: 'from-purple-400 to-purple-600',
+    },
+    {
       id: 4,
-      title: 'Google Data Analytics',
-      subtitle: 'Coursera Professional Certificate',
+      title: 'Ask Questions to Make Data-Driven Decisions',
+      subtitle: 'Google | Issued May 2026',
       icon: '📊',
       color: 'from-red-400 to-red-600',
+    },
+    {
+      id: 5,
+      title: 'Foundations: Data, Data, Everywhere',
+      subtitle: 'Google | Issued Apr 2026',
+      icon: '📈',
+      color: 'from-indigo-400 to-indigo-600',
     },
   ];
 

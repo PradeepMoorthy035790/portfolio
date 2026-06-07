@@ -20,14 +20,14 @@ export default function Skills() {
       ],
     },
     {
-      category: 'Data Analytics & Engineering',
+      category: 'Data Engineering & Processing',
       skills: [
-        { name: 'Data Analysis', icon: null, color: '#0EA5E9' },
-        { name: 'Statistical Analysis', icon: null, color: '#0EA5E9' },
-        { name: 'Data Transformation', icon: null, color: '#0EA5E9' },
         { name: 'ETL Pipelines', icon: null, color: '#0EA5E9' },
-        { name: 'Predictive Modeling', icon: null, color: '#0EA5E9' },
-        { name: 'Process Optimization', icon: null, color: '#0EA5E9' },
+        { name: 'Data Preprocessing', icon: null, color: '#0EA5E9' },
+        { name: 'Statistical Analysis', icon: null, color: '#0EA5E9' },
+        { name: 'NumPy & Pandas', icon: null, color: '#0EA5E9' },
+        { name: 'SMOTE & KNN', icon: null, color: '#0EA5E9' },
+        { name: 'Data Quality Auditing', icon: null, color: '#0EA5E9' },
       ],
     },
     {
@@ -35,19 +35,21 @@ export default function Skills() {
       skills: [
         { name: 'Scikit-learn', icon: SiScikitlearn, color: '#f7931e' },
         { name: 'XGBoost', icon: null, color: '#1890ff' },
+        { name: 'Feature Engineering', icon: null, color: '#6366f1' },
+        { name: 'SHAP (Explainability)', icon: null, color: '#6366f1' },
         { name: 'Deep Learning (CNN/VGG)', icon: null, color: '#6366f1' },
-        { name: 'SHAP (Model Explainability)', icon: null, color: '#6366f1' },
-        { name: 'Machine Learning Models', icon: null, color: '#6366f1' },
-        { name: 'AI-driven Insights', icon: null, color: '#6366f1' },
+        { name: 'Survival Analysis', icon: null, color: '#6366f1' },
       ],
     },
     {
-      category: 'Visualization, BI & Enterprise Tools',
+      category: 'Visualization, BI & Healthcare Systems',
       skills: [
-        { name: 'Power BI', icon: null, color: '#F2CC8F' },
+        { name: 'Power BI (DAX/Power Query)', icon: null, color: '#F2CC8F' },
         { name: 'Tableau', icon: null, color: '#E74E1F' },
+        { name: 'Matplotlib & Seaborn', icon: null, color: '#11557C' },
         { name: 'Excel (Advanced)', icon: null, color: '#217346' },
-        { name: 'Matplotlib', icon: null, color: '#11557C' },
+        { name: 'Banner (Healthcare ERP)', icon: null, color: '#FF6B6B' },
+        { name: 'OnBase (ECM System)', icon: null, color: '#4D96FF' },
       ],
     },
   ];
@@ -89,7 +91,7 @@ export default function Skills() {
           transition={{ delay: 0.2, duration: 0.6 }}
           className="text-center text-gray-600 dark:text-gray-400 mb-16 text-lg"
         >
-          A comprehensive toolkit for data science and analytics
+          Healthcare-focused technical expertise spanning predictive modeling, data engineering, and clinical systems
         </motion.p>
 
         <motion.div
@@ -157,28 +159,28 @@ export default function Skills() {
           <div className="grid md:grid-cols-3 gap-6">
             {[
               {
-                title: 'Predictive Modeling',
-                desc: 'Building ML models that achieve 85%+ accuracy and deliver business insights',
+                title: 'Risk Stratification',
+                desc: 'Building models to identify high-risk patient cohorts for targeted interventions',
               },
               {
-                title: 'Business Analytics',
-                desc: 'Translating complex data into clear, actionable strategies for leadership',
+                title: 'Clinical Analytics',
+                desc: 'Translating healthcare datasets into operational and clinical improvements',
               },
               {
-                title: 'ETL & Data Pipelines',
-                desc: 'Designing automated workflows that save 100s of hours per year',
+                title: 'Automated ETL',
+                desc: 'Engineering enterprise data pipelines that consolidate disparate systems',
               },
               {
-                title: 'Data Visualization',
-                desc: 'Creating interactive dashboards that enable self-service analytics',
+                title: 'Interactive Dashboards',
+                desc: 'Designing real-time Power BI and Tableau solutions for clinical stakeholders',
               },
               {
-                title: 'Feature Engineering',
-                desc: 'Crafting relevant features that improve model performance',
+                title: 'Data Quality & Compliance',
+                desc: 'Ensuring regulatory-ready datasets through rigorous auditing and reconciliation',
               },
               {
-                title: 'Problem Solving',
-                desc: 'Breaking down complex problems and delivering scalable solutions',
+                title: 'Healthcare Systems',
+                desc: 'Experience with Banner ERP, OnBase ECM, and enterprise database systems',
               },
             ].map((competency, idx) => (
               <motion.div

@@ -91,9 +91,7 @@ export default function Footer() {
           className="text-center text-gray-400"
         >
           <p>
-            © {currentYear} Pradeep Sathiamoorthy. All rights reserved. Crafted
-            with{' '}
-            <span className="text-red-500">❤️</span> using React & Next.js
+            © {currentYear} Pradeep Sathiamoorthy. All rights reserved.
           </p>
         </motion.div>
       </div>

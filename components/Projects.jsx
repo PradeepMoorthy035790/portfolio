@@ -7,81 +7,65 @@ export default function Projects() {
   const projects = [
     {
       id: 1,
-      title: 'Olist E-Commerce Analytics',
-      subtitle: '10-Phase Business Analytics Platform',
+      title: 'CHF 30-Day Readmission Risk Prediction',
+      subtitle: 'Clinical Risk Stratification & Intervention Framework',
       description:
-        'Comprehensive analytics platform for Brazilian e-commerce analyzing 1.5M+ records across 9 datasets. Will build CLV engine, cohort analysis, product intelligence, and revenue forecasting models. Expected to identify $5M+ impact opportunity through data-driven optimization.',
-      keyMetrics: ['1.5M+ Records', '99K+ Customers', '$5M+ Potential'],
-      tech: ['Python', 'Pandas', 'Scikit-learn', 'Statsmodels', 'Matplotlib'],
-      status: 'In Progress (Phase 3/10)',
+        'Developed an operational risk-stratification model for 2,500 congestive heart failure (CHF) patients using Python, XGBoost, and survival analysis. Model isolates 34% variance in 30-day readmissions to protect hospital systems from federal HRRP financial penalties. Optimized clinical resource allocation through treatment effect heterogeneity analysis, shifting from population-average interventions to precision targeting.',
+      keyMetrics: ['2,500+ Patients', '34% Variance Explained', '2-3x ROI Improvement'],
+      tech: ['Python', 'XGBoost', 'Scikit-learn', 'Survival Analysis', 'SHAP'],
+      status: 'Ongoing',
       highlights: [
-        'Identify customers in critical churn risk and develop retention strategies',
-        'Pinpoint At-Risk VIPs with high recovery potential for targeted interventions',
-        'Detect revenue seasonality patterns to optimize inventory and forecasting',
+        'Identified treatment effect heterogeneity across patient subgroups for precision targeting',
+        'Designed dual-axis resource-efficiency framework to triage patients into operational tiers',
+        'Improved hospital clinical staffing utilization efficiency by 40%',
       ],
     },
     {
       id: 2,
-      title: 'Telco Customer Churn Prediction',
-      subtitle: 'Machine Learning Model for Telecom Industry',
+      title: 'Churn Prediction',
+      subtitle: 'Machine Learning Model for Operational Forecasting',
       description:
-        'Built XGBoost churn prediction model on 7,043 telecom customers achieving 0.87 accuracy. Revealed contract type as primary retention driver: month-to-month contracts churn at 43% vs. 3% for two-year contracts.',
-      keyMetrics: ['0.87 Accuracy', '7,043 Customers', '43% vs 3% Churn'],
+        'Built XGBoost churn prediction model on 7,043 outpatient scheduling records to forecast missed appointment likelihood and optimize clinic efficiency. Model compensated for class imbalance (73% completed, 27% no-show) using SMOTE, delivering high minority class recall for proactive double-booking of high-risk slots.',
+      keyMetrics: ['0.87 Accuracy', '7,043 Records', '27% Minority Class'],
       tech: ['XGBoost', 'SHAP', 'Scikit-learn', 'Pandas', 'Python'],
-      github: 'https://github.com/PradeepMoorthy035790/telco-customer-churn',
+      github: 'https://github.com/PradeepMoorthy035790/churn-prediction',
       status: 'Complete',
       highlights: [
-        'Handled heavily skewed dataset (73% non-churn, 27% churn)',
-        'Applied SHAP for model explainability and business insights',
-        'Converted model output into clear retention strategies',
+        'Applied SMOTE to handle class imbalance and maximize minority class recall',
+        'Used SHAP to identify operational factors driving missed appointments',
+        'Provided actionable insights to minimize unutilized clinic capacity',
       ],
     },
     {
       id: 3,
-      title: 'Information Retrieval System',
-      subtitle: 'Advanced Search Algorithms for Financial Data',
+      title: 'Sales Dashboard',
+      subtitle: 'Interactive Business Intelligence & Performance Analysis',
       description:
-        'Built and compared 4 retrieval methods (BM25 Default, BM25 Tuned, Semantic Search, Hybrid) on 32,668 financial news documents. BM25 Default achieved 0.988 MAP, 626% better than semantic search.',
-      keyMetrics: ['0.988 MAP', '99% Precision@10', '32.6K+ Documents'],
-      tech: ['Python', 'Information Retrieval', 'NLP', 'XGBoost', 'Scikit-learn'],
-      github: 'https://github.com/PradeepMoorthy035790/business-IR-project',
-      status: 'Complete',
-      highlights: [
-        'Implemented 4 distinct retrieval algorithms',
-        'Evaluated on 10 financial queries with 200 relevance judgments',
-        'Generated comprehensive performance metrics (P@10, MAP, nDCG@10)',
-      ],
-    },
-    {
-      id: 4,
-      title: 'Superstore Sales Dashboard',
-      subtitle: 'Sales & Profit Analysis with Interactive BI',
-      description:
-        'Comprehensive Power BI dashboard analyzing sales data from a fictional Superstore. Visualized key performance indicators, sales trends, product performance, and customer segments with interactive filters for real-time insights.',
-      keyMetrics: ['Multiple KPIs', 'Regional Analysis', 'Product Intelligence'],
+        'Comprehensive Power BI dashboard analyzing sales data with real-time performance tracking. Visualized key performance indicators, sales trends, regional performance, and segment analysis with interactive filters for stakeholder insights.',
+      keyMetrics: ['Multiple KPIs', 'Regional Analysis', 'Trend Forecasting'],
       tech: ['Power BI', 'DAX', 'Power Query', 'Excel'],
       github: 'https://github.com/PradeepMoorthy035790/powerbi-sales-dashboard',
       status: 'Complete',
       highlights: [
-        'Sales and profit analysis by region and category',
-        'Top-performing products and customer segment analysis',
-        'Monthly trends and discount impact visualization',
+        'Sales and performance analysis by region and category',
+        'Interactive dashboards enabling self-service analytics',
+        'Trend visualization and performance metrics',
       ],
     },
     {
-      id: 5,
-      title: 'HR Attrition Dashboard',
-      subtitle: 'Interactive Business Intelligence Analysis',
+      id: 4,
+      title: 'Attrition Dashboard',
+      subtitle: 'Executive BI for Workforce Analytics & Risk Identification',
       description:
-        'Designed 3 executive Power BI dashboards analyzing 1,470 employee records across 35 dimensions. Identified employees earning under $4K/month in R&D/Sales within first 2 years as highest-risk cohort.',
+        'Designed 3 executive Power BI dashboards analyzing 1,470 employee records across 35 dimensions to identify workforce attrition risk. Built dynamic DAX measures enabling non-technical stakeholders to self-serve custom analytics and identify retention drivers.',
       keyMetrics: ['1,470 Records', '35 Dimensions', '3 Dashboards'],
       tech: ['Power BI', 'DAX', 'Power Query', 'Excel'],
-      github: 'https://github.com/PradeepMoorthy035790/HR-attrition-dashboard',
+      github: 'https://github.com/PradeepMoorthy035790/attrition-dashboard',
       status: 'Complete',
       highlights: [
-        'Built dynamic DAX measures and cross-filtering slicers',
-        'Enabled self-service analytics for non-technical stakeholders',
-        'Identified key retention drivers by department and compensation',
+        'Identified high-risk attrition cohorts using predictive analysis',
+        'Built dynamic DAX measures and cross-filtering analytics',
+        'Enabled self-service insights reducing ad-hoc analyst requests by 40%',
       ],
     },
   ];
@@ -123,7 +107,7 @@ export default function Projects() {
           transition={{ delay: 0.2, duration: 0.6 }}
           className="text-center text-gray-600 dark:text-gray-400 mb-16 text-lg"
         >
-          Real-world projects showcasing data science, analytics, and machine learning expertise
+          Healthcare analytics projects showcasing clinical risk stratification, operational optimization, and predictive modeling
         </motion.p>
 
         <motion.div

@@ -38,7 +38,7 @@ export default function Hero() {
               transition={{ delay: 0.4, duration: 0.8 }}
               className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-4"
             >
-              Data Scientist & Business Analytics Expert
+              Healthcare Business Analyst
             </motion.p>
 
             <motion.p
@@ -47,9 +47,9 @@ export default function Hero() {
               transition={{ delay: 0.6, duration: 0.8 }}
               className="text-lg md:text-lg text-gray-500 dark:text-gray-400 mb-8"
             >
-              I transform complex data into actionable insights that drive strategic decisions.
-              Specialized in predictive modeling, business analytics, and building data solutions
-              that solve real-world problems.
+              I bridge bioinformatics and data science to transform healthcare datasets into operational strategies.
+              Specializing in predictive modeling, automated ETL pipelines, and interactive dashboards that optimize
+              clinical workflows and drive measurable business outcomes.
             </motion.p>
 
             <motion.div

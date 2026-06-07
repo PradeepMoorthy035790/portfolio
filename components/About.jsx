@@ -23,19 +23,19 @@ export default function About() {
           className="mb-12"
         >
           <p className="text-lg text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-            I'm a <span className="font-semibold text-blue-600 dark:text-blue-400">Data Scientist & Analytics Professional</span> with a Master's degree in Data Science & Analytics from Florida Atlantic University. I specialize in transforming complex data into actionable insights that drive smarter business decisions.
+            I'm a <span className="font-semibold text-blue-600 dark:text-blue-400">Healthcare Business Analyst</span> with a Master's degree in Data Science & Analytics from Florida Atlantic University and a foundation in Bioinformatics. I translate complex healthcare and genomic datasets into actionable operational strategies that drive measurable business impact.
           </p>
 
           <p className="text-lg text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-            My experience spans <span className="font-semibold text-blue-600 dark:text-blue-400">machine learning, predictive analytics, data visualization, and business intelligence</span>, where I combine technical expertise with a strong understanding of real-world business problems. From building predictive models to designing interactive dashboards, I focus on creating solutions that are both impactful and scalable.
+            My expertise spans <span className="font-semibold text-blue-600 dark:text-blue-400">predictive modeling, automated ETL pipelines, business intelligence dashboards, and statistical analysis</span>. I combine clinical acumen with technical precision to solve real-world healthcare challenges—from improving patient outcomes to optimizing operational workflows and enforcing regulatory compliance.
           </p>
 
           <p className="text-lg text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-            I'm passionate about <span className="font-semibold text-blue-600 dark:text-blue-400">uncovering patterns hidden in data</span> and turning them into measurable outcomes — whether that means improving operational efficiency, identifying growth opportunities, or optimizing decision-making processes.
+            I'm passionate about <span className="font-semibold text-blue-600 dark:text-blue-400">discovering patterns within healthcare data</span> that drive precision interventions and inform strategic decisions. Whether analyzing patient cohorts, building risk-stratification models, or designing resource-efficiency frameworks, I focus on human-centered analysis that improves lives.
           </p>
 
           <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-            With hands-on experience in tools like <span className="font-semibold text-blue-600 dark:text-blue-400">Python, SQL, Power BI, Tableau, and Machine Learning frameworks</span>, I enjoy building data-driven solutions that deliver clarity, strategy, and value.
+            With hands-on experience in <span className="font-semibold text-blue-600 dark:text-blue-400">Python, SQL, Power BI, XGBoost, and healthcare systems (Banner, OnBase)</span>, I build data solutions that translate clinical complexity into actionable business strategy.
           </p>
         </motion.div>
 

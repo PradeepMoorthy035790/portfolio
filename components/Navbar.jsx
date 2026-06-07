@@ -65,6 +65,12 @@ export default function Navbar() {
               About
             </button>
             <button
+              onClick={() => scrollToSection('skills')}
+              className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
+            >
+              Skills
+            </button>
+            <button
               onClick={() => scrollToSection('experience')}
               className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
             >
@@ -77,16 +83,16 @@ export default function Navbar() {
               Projects
             </button>
             <button
-              onClick={() => scrollToSection('skills')}
-              className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
-            >
-              Skills
-            </button>
-            <button
               onClick={() => scrollToSection('certifications')}
               className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
             >
               Certifications
+            </button>
+            <button
+              onClick={() => scrollToSection('achievements')}
+              className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
+            >
+              Achievements
             </button>
             <button
               onClick={() => scrollToSection('contact')}
@@ -127,6 +133,12 @@ export default function Navbar() {
                 About
               </button>
               <button
+                onClick={() => scrollToSection('skills')}
+                className="block w-full text-left px-3 py-2 rounded-md text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700"
+              >
+                Skills
+              </button>
+              <button
                 onClick={() => scrollToSection('experience')}
                 className="block w-full text-left px-3 py-2 rounded-md text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700"
               >
@@ -139,16 +151,16 @@ export default function Navbar() {
                 Projects
               </button>
               <button
-                onClick={() => scrollToSection('skills')}
-                className="block w-full text-left px-3 py-2 rounded-md text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700"
-              >
-                Skills
-              </button>
-              <button
                 onClick={() => scrollToSection('certifications')}
                 className="block w-full text-left px-3 py-2 rounded-md text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700"
               >
                 Certifications
+              </button>
+              <button
+                onClick={() => scrollToSection('achievements')}
+                className="block w-full text-left px-3 py-2 rounded-md text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700"
+              >
+                Achievements
               </button>
               <button
                 onClick={() => scrollToSection('contact')}

@@ -1,6 +1,6 @@
-# Pradeep's Data Science Portfolio
+# Pradeep's Healthcare Business Analyst Portfolio
 
-A modern, interactive portfolio website showcasing data science projects, business analytics, and machine learning expertise.
+A modern, interactive portfolio website showcasing healthcare analytics expertise, predictive modeling, and business intelligence solutions.
 
 **Live Demo:** [Coming Soon on Vercel]
 
@@ -55,6 +55,8 @@ A modern, interactive portfolio website showcasing data science projects, busine
 - **Styling:** Tailwind CSS
 - **Animations:** Framer Motion
 - **Icons:** React Icons, Skillicons
+- **Core Tools:** Python, SQL, Power BI, XGBoost, Scikit-learn
+- **Healthcare Systems:** Banner, OnBase, Enterprise Databases
 - **Deployment:** Vercel
 - **Package Manager:** npm
 
