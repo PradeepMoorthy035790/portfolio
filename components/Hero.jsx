@@ -38,7 +38,7 @@ export default function Hero() {
               transition={{ delay: 0.4, duration: 0.8 }}
               className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-4"
             >
-              Healthcare Business Analyst
+              Data Engineer
             </motion.p>
 
             <motion.p
@@ -47,9 +47,9 @@ export default function Hero() {
               transition={{ delay: 0.6, duration: 0.8 }}
               className="text-lg md:text-lg text-gray-500 dark:text-gray-400 mb-8"
             >
-              I bridge bioinformatics and data science to transform healthcare datasets into operational strategies.
-              Specializing in predictive modeling, automated ETL pipelines, and interactive dashboards that optimize
-              clinical workflows and drive measurable business outcomes.
+              I build reliable data pipelines and move business data to modern platforms, currently at Royal Caribbean.
+              I have a Master's in Data Science, with earlier experience in reporting, predictive modeling, and
+              process automation.
             </motion.p>
 
             <motion.div

@@ -20,7 +20,7 @@ export default function Footer() {
               Pradeep Sathiamoorthy
             </h3>
             <p className="text-gray-400">
-              Data Scientist | Business Analyst | Problem Solver
+              Data Engineer | Databricks, PySpark, SQL, Python
             </p>
           </div>
 
@@ -79,7 +79,7 @@ export default function Footer() {
                 pradeep035790@gmail.com
               </a>
             </p>
-            <p className="text-gray-400">📍 Boca Raton, FL</p>
+            <p className="text-gray-400">📍 Delray Beach, FL</p>
           </div>
         </motion.div>
 

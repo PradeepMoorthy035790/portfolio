@@ -15,7 +15,7 @@ export default function Contact() {
     {
       icon: HiLocationMarker,
       title: 'Location',
-      value: 'Boca Raton, FL',
+      value: 'Delray Beach, FL',
       link: '#',
     },
   ];
@@ -53,7 +53,7 @@ export default function Contact() {
           transition={{ delay: 0.2, duration: 0.6 }}
           className="text-center text-gray-600 dark:text-gray-400 mb-16 text-lg"
         >
-          I'm always open to discussing new projects, data science opportunities, or collaborations.
+          I'm always open to discussing new projects, data engineering opportunities, or collaborations.
           Feel free to reach out!
         </motion.p>
 

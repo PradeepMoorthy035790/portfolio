@@ -2,54 +2,66 @@
 
 import { motion } from 'framer-motion';
 import {
+  SiApachespark,
+  SiDatabricks,
+  SiGit,
+  SiGithubactions,
+  SiGooglebigquery,
+  SiLinux,
+  SiPandas,
+  SiPytest,
   SiPython,
   SiR,
-  SiLinux,
   SiScikitlearn,
 } from 'react-icons/si';
 
 export default function Skills() {
   const skillCategories = [
     {
-      category: 'Programming & Technical Skills',
+      category: 'Data Engineering',
+      skills: [
+        { name: 'Databricks', icon: SiDatabricks, color: '#FF3621' },
+        { name: 'PySpark', icon: SiApachespark, color: '#E25A1C' },
+        { name: 'Delta Lake', icon: null, color: '#0EA5E9' },
+        { name: 'Auto Loader', icon: null, color: '#0EA5E9' },
+        { name: 'MERGE Loads', icon: null, color: '#0EA5E9' },
+        { name: 'Medallion Architecture', icon: null, color: '#0EA5E9' },
+        { name: 'Reconciliation', icon: null, color: '#0EA5E9' },
+        { name: 'BigQuery', icon: SiGooglebigquery, color: '#669DF6' },
+      ],
+    },
+    {
+      category: 'Programming & Testing',
       skills: [
         { name: 'Python', icon: SiPython, color: '#3776ab' },
-        { name: 'R', icon: SiR, color: '#276dc3' },
         { name: 'SQL', icon: null, color: '#336791' },
+        { name: 'R', icon: SiR, color: '#276dc3' },
+        { name: 'Pandas & NumPy', icon: SiPandas, color: '#6366f1' },
+        { name: 'pytest', icon: SiPytest, color: '#0A9EDC' },
+        { name: 'Git', icon: SiGit, color: '#F05032' },
+        { name: 'GitHub Actions', icon: SiGithubactions, color: '#2088FF' },
         { name: 'Linux', icon: SiLinux, color: '#FCC624' },
       ],
     },
     {
-      category: 'Data Engineering & Processing',
-      skills: [
-        { name: 'ETL Pipelines', icon: null, color: '#0EA5E9' },
-        { name: 'Data Preprocessing', icon: null, color: '#0EA5E9' },
-        { name: 'Statistical Analysis', icon: null, color: '#0EA5E9' },
-        { name: 'NumPy & Pandas', icon: null, color: '#0EA5E9' },
-        { name: 'SMOTE & KNN', icon: null, color: '#0EA5E9' },
-        { name: 'Data Quality Auditing', icon: null, color: '#0EA5E9' },
-      ],
-    },
-    {
-      category: 'Machine Learning & AI',
+      category: 'Machine Learning',
       skills: [
         { name: 'Scikit-learn', icon: SiScikitlearn, color: '#f7931e' },
         { name: 'XGBoost', icon: null, color: '#1890ff' },
+        { name: 'SHAP', icon: null, color: '#6366f1' },
         { name: 'Feature Engineering', icon: null, color: '#6366f1' },
-        { name: 'SHAP (Explainability)', icon: null, color: '#6366f1' },
-        { name: 'Deep Learning (CNN/VGG)', icon: null, color: '#6366f1' },
         { name: 'Survival Analysis', icon: null, color: '#6366f1' },
+        { name: 'Causal Inference', icon: null, color: '#6366f1' },
       ],
     },
     {
-      category: 'Visualization, BI & Healthcare Systems',
+      category: 'BI & Tools',
       skills: [
-        { name: 'Power BI (DAX/Power Query)', icon: null, color: '#F2CC8F' },
+        { name: 'Power BI (DAX, Power Query)', icon: null, color: '#B7791F' },
         { name: 'Tableau', icon: null, color: '#E74E1F' },
-        { name: 'Matplotlib & Seaborn', icon: null, color: '#11557C' },
-        { name: 'Excel (Advanced)', icon: null, color: '#217346' },
-        { name: 'Banner (Healthcare ERP)', icon: null, color: '#FF6B6B' },
-        { name: 'OnBase (ECM System)', icon: null, color: '#4D96FF' },
+        { name: 'Excel', icon: null, color: '#217346' },
+        { name: 'OnBase', icon: null, color: '#4D96FF' },
+        { name: 'Banner', icon: null, color: '#FF6B6B' },
       ],
     },
   ];
@@ -91,7 +103,7 @@ export default function Skills() {
           transition={{ delay: 0.2, duration: 0.6 }}
           className="text-center text-gray-600 dark:text-gray-400 mb-16 text-lg"
         >
-          Healthcare-focused technical expertise spanning predictive modeling, data engineering, and clinical systems
+          Tools I use to build pipelines, check data, and share results
         </motion.p>
 
         <motion.div
@@ -159,28 +171,28 @@ export default function Skills() {
           <div className="grid md:grid-cols-3 gap-6">
             {[
               {
-                title: 'Risk Stratification',
-                desc: 'Building models to identify high-risk patient cohorts for targeted interventions',
+                title: 'Data Pipelines',
+                desc: 'Loading, cleaning, and organizing data so that teams can rely on it',
               },
               {
-                title: 'Clinical Analytics',
-                desc: 'Translating healthcare datasets into operational and clinical improvements',
+                title: 'Data Migration',
+                desc: 'Moving tables to a new platform and comparing them with the original',
               },
               {
-                title: 'Automated ETL',
-                desc: 'Engineering enterprise data pipelines that consolidate disparate systems',
+                title: 'Data Quality',
+                desc: 'Finding duplicates, gaps, and inconsistent codes, and getting them fixed',
               },
               {
-                title: 'Interactive Dashboards',
-                desc: 'Designing real-time Power BI and Tableau solutions for clinical stakeholders',
+                title: 'Dashboards',
+                desc: 'Building Power BI reports that people can explore on their own',
               },
               {
-                title: 'Data Quality & Compliance',
-                desc: 'Ensuring regulatory-ready datasets through rigorous auditing and reconciliation',
+                title: 'Predictive Modeling',
+                desc: 'Estimating risk and explaining what drives it',
               },
               {
-                title: 'Healthcare Systems',
-                desc: 'Experience with Banner ERP, OnBase ECM, and enterprise database systems',
+                title: 'Working With Data Owners',
+                desc: 'Raising problems clearly and verifying the fixes',
               },
             ].map((competency, idx) => (
               <motion.div

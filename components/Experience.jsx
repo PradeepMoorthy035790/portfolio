@@ -6,16 +6,36 @@ import { HiCheckCircle } from 'react-icons/hi';
 export default function Experience() {
   const experiences = [
     {
+      title: 'Data Engineer',
+      company: 'Royal Caribbean Cruises Ltd. (contract through Kforce)',
+      period: 'Sep 2026 - Present',
+      location: 'Miami, FL',
+      summary:
+        'I help move marketing and customer data from older systems to Databricks, so that teams can report from one trusted place.',
+      highlights: [
+        'Building tables: I built core marketing tables in development. Each load adds or updates only the records that changed, and I compare the results with the original data in testing.',
+        'Planning the move: I reviewed marketing and CRM tables column by column, then recommended whether to reuse, extend, build, fix, or retire each one.',
+        'Replacing older reports: I built a customer view, now in development, to help reports move off Oracle.',
+        'Fixing data at the source: I found inconsistent codes in customer contact data, raised them with the data owner, and verified the fix.',
+        'Removing duplicates: I checked guest purchase data for a table in development, found duplicate records, and set a rule to remove them.',
+        'Helping the contact center: I developed and tested an update that adds ship, sail date, and recent trips to customer profiles.',
+      ],
+      tech: ['Databricks', 'Delta Lake', 'PySpark', 'SQL', 'Python', 'Git'],
+    },
+    {
       title: 'Data Analyst (Graduate Assistant)',
       company: 'Florida Atlantic University',
       period: 'Jan 2025 - May 2026',
       location: 'Boca Raton, FL',
+      summary:
+        'I turned records from several university systems into reports and dashboards that staff used to keep work on track.',
       highlights: [
-        'Engineered automated ETL pipelines using SQL and Python to consolidate data across 3+ disparate enterprise database systems, reducing manual processing time by 8 hours/week and streamlining routine and ad-hoc reporting accuracy by 15%',
-        'Designed predictive logistic regression models on 2 years of historical lifecycle data to identify operational bottlenecks, driving targeted interventions that boosted pipeline completion by 12% and unlocked $500K+ in projected business value',
-        'Conducted rigorous data quality auditing, validation, and reconciliation for 500+ stakeholder records across core enterprise content management (ECM) systems, resolving 200+ data discrepancies to ensure compliance-ready inputs',
-        'Built interactive Power BI dashboards tracking 500+ individuals across 5 key operational milestones, reducing process cycle times by 40% and improving on-time milestone completion from 65% to 92% using automated at-risk alerts',
+        'Automated reporting across 3+ systems with SQL and Python, saving 8 hours a week and raising accuracy by 15%.',
+        'Used 2 years of data and logistic regression to find bottlenecks, helping raise pipeline completion by 12% with $500K+ in projected value.',
+        'Audited 500+ records and resolved 200+ discrepancies before reporting.',
+        'Built Power BI dashboards tracking 500+ people across 5 milestones, with alerts for those falling behind. On-time completion rose from 65% to 92%.',
       ],
+      tech: ['Python', 'SQL', 'Pandas', 'Power BI', 'OnBase', 'Banner'],
     },
   ];
 
@@ -79,6 +99,10 @@ export default function Experience() {
                 </div>
               </div>
 
+              <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
+                {exp.summary}
+              </p>
+
               <div className="space-y-3">
                 {exp.highlights.map((highlight, idx) => (
                   <div key={idx} className="flex gap-3">
@@ -90,21 +114,12 @@ export default function Experience() {
                 ))}
               </div>
 
-              <div className="mt-6 p-4 bg-blue-50 dark:bg-blue-950 rounded-lg border border-blue-200 dark:border-blue-800">
-                <p className="text-sm font-semibold text-blue-900 dark:text-blue-100 mb-2">
-                  Key Achievement:
-                </p>
-                <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-sm">
-                  This role was pivotal in transitioning from data science theory to real-world operational execution. Beyond mastering data governance and enterprise systems, I collaborated with cross-functional departments to translate complex tracking data into actionable insights—directly optimizing workflows and cementing my commitment to driving efficiency in structured stakeholder ecosystems.
-                </p>
-              </div>
-
               <div className="mt-6 pt-6 border-t border-gray-200 dark:border-gray-700">
                 <p className="text-sm font-semibold text-gray-600 dark:text-gray-400 mb-3">
                   Key Technologies:
                 </p>
                 <div className="flex flex-wrap gap-2">
-                  {['Python', 'SQL', 'Pandas', 'Power BI', 'ETL', 'Data Analysis'].map(
+                  {exp.tech.map(
                     (tech) => (
                       <span
                         key={tech}

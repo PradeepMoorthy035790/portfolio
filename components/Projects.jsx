@@ -7,65 +7,79 @@ export default function Projects() {
   const projects = [
     {
       id: 1,
-      title: 'CHF 30-Day Readmission Risk Prediction',
-      subtitle: 'Clinical Risk Stratification & Intervention Framework',
+      title: 'Marketing Funnel Pipeline',
+      subtitle: 'Which marketing channels bring visitors who buy?',
       description:
-        'Developed an operational risk-stratification model for 2,500 congestive heart failure (CHF) patients using Python, XGBoost, and survival analysis. Model isolates 34% variance in 30-day readmissions to protect hospital systems from federal HRRP financial penalties. Optimized clinical resource allocation through treatment effect heterogeneity analysis, shifting from population-average interventions to precision targeting.',
-      keyMetrics: ['2,500+ Patients', '34% Variance Explained', '2-3x ROI Improvement'],
-      tech: ['Python', 'XGBoost', 'Scikit-learn', 'Survival Analysis', 'SHAP'],
-      status: 'Ongoing',
+        "A Databricks pipeline that turns raw visits from Google's public online store data into daily channel and funnel totals. It loads the events, cleans them, groups them into visits, and checks the results before anyone uses them. Channel means how a visitor was first acquired, and the data has no ad spend.",
+      keyMetrics: ['98,897 Events', '2 Days of Data', '6 Quality Checks'],
+      tech: ['Databricks', 'PySpark', 'SQL', 'Auto Loader', 'Delta Lake', 'BigQuery API', 'pytest'],
+      github: 'https://github.com/PradeepMoorthy035790/marketing-pipeline',
+      status: 'Complete',
       highlights: [
-        'Identified treatment effect heterogeneity across patient subgroups for precision targeting',
-        'Designed dual-axis resource-efficiency framework to triage patients into operational tiers',
-        'Improved hospital clinical staffing utilization efficiency by 40%',
+        'Referral traffic converted best on Black Friday 2020, at 3.55%',
+        'Days that are already loaded are skipped, so the pipeline can be run again safely',
+        'Quality checks stop the run when the data is wrong',
       ],
     },
     {
       id: 2,
-      title: 'Churn Prediction',
-      subtitle: 'Machine Learning Model for Operational Forecasting',
+      title: 'CHF 30-Day Readmission Risk Prediction',
+      subtitle: 'Which heart failure patients need extra care?',
       description:
-        'Built XGBoost churn prediction model on 7,043 outpatient scheduling records to forecast missed appointment likelihood and optimize clinic efficiency. Model compensated for class imbalance (73% completed, 27% no-show) using SMOTE, delivering high minority class recall for proactive double-booking of high-risk slots.',
-      keyMetrics: ['0.87 Accuracy', '7,043 Records', '27% Minority Class'],
-      tech: ['XGBoost', 'SHAP', 'Scikit-learn', 'Pandas', 'Python'],
-      github: 'https://github.com/PradeepMoorthy035790/churn-prediction',
-      status: 'Complete',
+        'A model that flags heart failure patients at risk of returning to the hospital within 30 days. It also estimates which patient groups benefit most from extra care, so that limited staff time can go where it helps most.',
+      keyMetrics: ['2,500 Patients', '30-Day Risk', '2-3x Projected Gain'],
+      tech: ['Python', 'XGBoost', 'Scikit-learn', 'Survival Analysis', 'SHAP', 'Causal Inference'],
+      status: 'Ongoing',
       highlights: [
-        'Applied SMOTE to handle class imbalance and maximize minority class recall',
-        'Used SHAP to identify operational factors driving missed appointments',
-        'Provided actionable insights to minimize unutilized clinic capacity',
+        'Groups patients by risk and by how much they are likely to benefit from care',
+        'Explains which factors drive each risk score',
+        'Projects a 2-3x gain in return on care management',
       ],
     },
     {
       id: 3,
-      title: 'Sales Dashboard',
-      subtitle: 'Interactive Business Intelligence & Performance Analysis',
+      title: 'Customer Churn Prediction',
+      subtitle: 'Which telecom customers are likely to leave, and why?',
       description:
-        'Comprehensive Power BI dashboard analyzing sales data with real-time performance tracking. Visualized key performance indicators, sales trends, regional performance, and segment analysis with interactive filters for stakeholder insights.',
-      keyMetrics: ['Multiple KPIs', 'Regional Analysis', 'Trend Forecasting'],
-      tech: ['Power BI', 'DAX', 'Power Query', 'Excel'],
-      github: 'https://github.com/PradeepMoorthy035790/powerbi-sales-dashboard',
+        'A model that predicts which customers are likely to leave a telecom company and explains the main reasons, built on a public dataset. About 27% of the customers had left, so I balanced the training data to help the model learn from them.',
+      keyMetrics: ['7,043 Customers', '0.87 AUC', '27% Churned'],
+      tech: ['Python', 'XGBoost', 'SHAP', 'SMOTE', 'Scikit-learn', 'Pandas'],
+      github: 'https://github.com/PradeepMoorthy035790/telco-customer-churn',
       status: 'Complete',
       highlights: [
-        'Sales and performance analysis by region and category',
-        'Interactive dashboards enabling self-service analytics',
-        'Trend visualization and performance metrics',
+        'Month-to-month customers left far more often than those on two-year contracts (43% against 3%)',
+        'New customers with fiber internet and monthly contracts were the highest-risk group',
+        'SHAP shows the reasons behind each prediction',
       ],
     },
     {
       id: 4,
-      title: 'Attrition Dashboard',
-      subtitle: 'Executive BI for Workforce Analytics & Risk Identification',
+      title: 'Attrition Analytics',
+      subtitle: 'Which employees are most likely to leave?',
       description:
-        'Designed 3 executive Power BI dashboards analyzing 1,470 employee records across 35 dimensions to identify workforce attrition risk. Built dynamic DAX measures enabling non-technical stakeholders to self-serve custom analytics and identify retention drivers.',
+        'Three Power BI dashboards showing attrition by department, pay, and tenure, built on a public IBM HR dataset. Filters let people explore the data without asking an analyst.',
       keyMetrics: ['1,470 Records', '35 Dimensions', '3 Dashboards'],
       tech: ['Power BI', 'DAX', 'Power Query', 'Excel'],
-      github: 'https://github.com/PradeepMoorthy035790/attrition-dashboard',
+      github: 'https://github.com/PradeepMoorthy035790/HR-attrition-dashboard',
       status: 'Complete',
       highlights: [
-        'Identified high-risk attrition cohorts using predictive analysis',
-        'Built dynamic DAX measures and cross-filtering analytics',
-        'Enabled self-service insights reducing ad-hoc analyst requests by 40%',
+        'Highest risk: R&D and Sales staff earning under $4K a month in their first 2 years',
+        'Custom DAX measures and cross-filtering between charts',
+      ],
+    },
+    {
+      id: 5,
+      title: 'Sales Dashboard',
+      subtitle: 'How are sales doing by region and category?',
+      description:
+        'A Power BI dashboard on sample sales data, with key totals, trends, and filters by region, category, and customer segment.',
+      keyMetrics: ['Regional Analysis', 'Sales Trends', 'Segments'],
+      tech: ['Power BI', 'DAX', 'Power Query', 'Excel'],
+      github: 'https://github.com/PradeepMoorthy035790/powerbi-sales-dashboard',
+      status: 'Complete',
+      highlights: [
+        'Sales and performance by region and category',
+        'Filters that let people answer their own questions',
       ],
     },
   ];
@@ -107,7 +121,7 @@ export default function Projects() {
           transition={{ delay: 0.2, duration: 0.6 }}
           className="text-center text-gray-600 dark:text-gray-400 mb-16 text-lg"
         >
-          Healthcare analytics projects showcasing clinical risk stratification, operational optimization, and predictive modeling
+          Data pipelines, predictive models, and dashboards
         </motion.p>
 
         <motion.div
@@ -155,7 +169,7 @@ export default function Projects() {
                 {/* Highlights */}
                 <div className="mb-6">
                   <p className="text-sm font-semibold text-gray-600 dark:text-gray-400 mb-3">
-                    Key Achievements
+                    Highlights
                   </p>
                   <ul className="space-y-2">
                     {project.highlights.map((highlight, idx) => (
@@ -198,16 +212,18 @@ export default function Projects() {
                 </div>
 
                 {/* GitHub Link */}
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-blue-600 dark:text-blue-400 font-semibold hover:opacity-80 transition"
-                >
-                  <HiCode size={20} />
-                  View on GitHub
-                  <HiExternalLink size={16} />
-                </a>
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 text-blue-600 dark:text-blue-400 font-semibold hover:opacity-80 transition"
+                  >
+                    <HiCode size={20} />
+                    View on GitHub
+                    <HiExternalLink size={16} />
+                  </a>
+                )}
               </div>
             </motion.div>
           ))}

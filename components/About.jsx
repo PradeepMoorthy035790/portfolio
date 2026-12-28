@@ -23,19 +23,19 @@ export default function About() {
           className="mb-12"
         >
           <p className="text-lg text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-            I'm a <span className="font-semibold text-blue-600 dark:text-blue-400">Healthcare Business Analyst</span> with a Master's degree in Data Science & Analytics from Florida Atlantic University and a foundation in Bioinformatics. I translate complex healthcare and genomic datasets into actionable operational strategies that drive measurable business impact.
+            I'm a <span className="font-semibold text-blue-600 dark:text-blue-400">Data Engineer</span> who builds reliable data pipelines and moves business data to modern platforms. At Royal Caribbean, on contract through Kforce, I help move marketing data to Databricks.
           </p>
 
           <p className="text-lg text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-            My expertise spans <span className="font-semibold text-blue-600 dark:text-blue-400">predictive modeling, automated ETL pipelines, business intelligence dashboards, and statistical analysis</span>. I combine clinical acumen with technical precision to solve real-world healthcare challenges—from improving patient outcomes to optimizing operational workflows and enforcing regulatory compliance.
+            Much of my work is making sure data can be trusted. I <span className="font-semibold text-blue-600 dark:text-blue-400">compare new tables with the original data, find duplicates and inconsistent codes, and work with data owners</span> to get problems fixed.
           </p>
 
           <p className="text-lg text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-            I'm passionate about <span className="font-semibold text-blue-600 dark:text-blue-400">discovering patterns within healthcare data</span> that drive precision interventions and inform strategic decisions. Whether analyzing patient cohorts, building risk-stratification models, or designing resource-efficiency frameworks, I focus on human-centered analysis that improves lives.
+            Before that, I was a data analyst at Florida Atlantic University, where I <span className="font-semibold text-blue-600 dark:text-blue-400">automated reporting and built dashboards</span> that helped teams finish work on time.
           </p>
 
           <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-            With hands-on experience in <span className="font-semibold text-blue-600 dark:text-blue-400">Python, SQL, Power BI, XGBoost, and healthcare systems (Banner, OnBase)</span>, I build data solutions that translate clinical complexity into actionable business strategy.
+            I have a Master's in Data Science and Analytics and a bachelor's in Bioinformatics. I also build projects to practice what I learn, from data pipelines to healthcare models.
           </p>
         </motion.div>
 
@@ -47,23 +47,23 @@ export default function About() {
           className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12"
         >
           <div className="p-6 glass rounded-lg hover:shadow-lg transition">
-            <p className="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-2">Data-Driven Solutions</p>
-            <p className="text-gray-600 dark:text-gray-400">Turning Data into Business Strategy</p>
+            <p className="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-2">Data Pipelines</p>
+            <p className="text-gray-600 dark:text-gray-400">Loading, cleaning, and organizing business data</p>
           </div>
 
           <div className="p-6 glass rounded-lg hover:shadow-lg transition">
-            <p className="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-2">Python | SQL | Power BI</p>
-            <p className="text-gray-600 dark:text-gray-400">Core Technical Stack</p>
+            <p className="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-2">Databricks | PySpark | SQL</p>
+            <p className="text-gray-600 dark:text-gray-400">Main tools, along with Python</p>
           </div>
 
           <div className="p-6 glass rounded-lg hover:shadow-lg transition">
-            <p className="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-2">Predictive Analytics</p>
-            <p className="text-gray-600 dark:text-gray-400">Forecasting & Pattern Recognition</p>
+            <p className="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-2">Data Quality</p>
+            <p className="text-gray-600 dark:text-gray-400">Checks that catch bad data before it reaches reports</p>
           </div>
 
           <div className="p-6 glass rounded-lg hover:shadow-lg transition">
-            <p className="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-2">Business Intelligence</p>
-            <p className="text-gray-600 dark:text-gray-400">Interactive Reporting & KPIs</p>
+            <p className="text-2xl font-bold text-blue-600 dark:text-blue-400 mb-2">Reporting & Analytics</p>
+            <p className="text-gray-600 dark:text-gray-400">Power BI dashboards and predictive models</p>
           </div>
         </motion.div>
 

@@ -3,10 +3,10 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 
 export const metadata = {
-  title: 'Pradeep Sathiamoorthy | Data Scientist',
+  title: 'Pradeep Sathiamoorthy | Data Engineer',
   description:
-    'Data Scientist specializing in predictive modeling, business analytics, and actionable insights from complex data.',
-  keywords: ['Data Science', 'Analytics', 'Python', 'Machine Learning', 'Power BI'],
+    'Data engineer who builds reliable data pipelines and moves business data to modern platforms.',
+  keywords: ['Data Engineering', 'Databricks', 'PySpark', 'SQL', 'Python', 'Power BI'],
 };
 
 export default function RootLayout({ children }) {
