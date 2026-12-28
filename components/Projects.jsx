@@ -29,7 +29,7 @@ export default function Projects() {
         'A model that flags heart failure patients at risk of returning to the hospital within 30 days. It also estimates which patient groups benefit most from extra care, so that limited staff time can go where it helps most.',
       keyMetrics: ['2,500 Patients', '30-Day Risk', '2-3x Projected Gain'],
       tech: ['Python', 'XGBoost', 'Scikit-learn', 'Survival Analysis', 'SHAP', 'Causal Inference'],
-      status: 'Ongoing',
+      status: 'Complete',
       highlights: [
         'Groups patients by risk and by how much they are likely to benefit from care',
         'Explains which factors drive each risk score',
